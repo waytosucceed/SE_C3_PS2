@@ -1,0 +1,177 @@
+{
+  "heading": "Divisibility Rules",
+  "topics": [
+    {
+      "heading": "Divisibility Rules",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Is 78536 divisible by 12?",
+          "options": [
+            { "text": "Yes, because 536 is divisible by 12" },
+            { "text": "No, because it is not divisible by 4" },
+            { "text": "Yes, because 36 is divisible by 4" },
+            { "text": "No, because it is not divisible by 3" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 2,
+          "question": "Is 88888 divisible by 8, using the divisibility rule?",
+          "options": [
+            { "text": "Yes, because 8 × 11111 = 88888" },
+            { "text": "No, 88 is not divisible by 8" },
+            { "text": "Yes, since the last 3 digits (888) are divisible by 8" },
+            { "text": "No, because the sum of digits is odd" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 3,
+          "question": "Choose the largest digit to make 8429__ divisible by 5",
+          "options": [
+            { "text": "2" },
+            { "text": "0" },
+            { "text": "5" },
+            { "text": "1" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 4,
+          "question": "Which number is not divisible by 13?",
+          "options": [
+            { "text": "455" },
+            { "text": "534" },
+            { "text": "491" },
+            { "text": "Both B and C" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 5,
+          "question": "What digit should replace the blank in 23__51 to make it divisible by 3?",
+          "options": [
+            { "text": "0" },
+            { "text": "7" },
+            { "text": "8" },
+            { "text": "5" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 6,
+          "question": "Which number is not divisible by 4?",
+          "options": [
+            { "text": "516" },
+            { "text": "812" },
+            { "text": "2372" },
+            { "text": "799" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 7,
+          "question": "Which number is not divisible by 3?",
+          "options": [
+            { "text": "345" },
+            { "text": "672" },
+            { "text": "100" },
+            { "text": "999" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 8,
+          "question": "Which two numbers closest to 17635 are divisible by 9?",
+          "options": [
+            { "text": "17631 and 17640" },
+            { "text": "17628 and 17637" },
+            { "text": "17640 and 17634" },
+            { "text": "17622 and 17631" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "What digit should replace the blank in 5__382 to make it divisible by 9?",
+          "options": [
+            { "text": "0" },
+            { "text": "4" },
+            { "text": "1" },
+            { "text": "8" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Which of the following numbers is divisible by both 3 and 4, hence divisible by 12?",
+          "options": [
+            { "text": "216" },
+            { "text": "321" },
+            { "text": "342" },
+            { "text": "418" }
+          ],
+          "answer": 0
+        },
+        {
+    "questionNo": 11,
+    "question": "If 6723 is divisible by 9, which of the following is definitely also divisible by 9?",
+    "options": [
+      { "text": "6723 + 18" },
+      { "text": "6723 – 27" },
+      { "text": "6723 + 2" },
+      { "text": "Both A and B" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "Which of the following numbers is divisible by 12?",
+    "options": [
+      { "text": "132" },
+      { "text": "180" },
+      { "text": "156" },
+      { "text": "All of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Which of the following numbers is not divisible by 12?",
+    "options": [
+      { "text": "216" },
+      { "text": "324" },
+      { "text": "340" },
+      { "text": "372" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "Which number is divisible by 13?",
+    "options": [
+      { "text": "298" },
+      { "text": "311" },
+      { "text": "352" },
+      { "text": "377" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "Which number is not divisible by 13?",
+    "options": [
+      { "text": "221" },
+      { "text": "265" },
+      { "text": "299" },
+      { "text": "351" }
+    ],
+    "answer": 1
+  }
+      ]
+      
+      
+    }
+  ]
+}
